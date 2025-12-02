@@ -15,6 +15,7 @@ I am a versatile graphic designer and creative professional passionate about tur
 Eye-catching posters for businesses, church events, and personal occasions that capture attention and convey clear messages.
 
 ![Poster Example](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/poster1.jpg)
+![Professional Shoe Brand Flyer  Instagram Portrait (1) - Made with PosterMyWall (2) (2)](https://github.com/user-attachments/assets/f87c48ba-0812-449b-82a7-07eb77195e2f)
 
 </details>
 
@@ -24,6 +25,7 @@ Eye-catching posters for businesses, church events, and personal occasions that 
 Promotional flyers designed to make your business stand out through strong visuals and clear messaging.
 
 ![Flyer Example](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/flyer1.jpg)
+![Decamfam](https://github.com/user-attachments/assets/cb880f11-36d0-43d3-85e2-97e05984fc4c)
 
 </details>
 
