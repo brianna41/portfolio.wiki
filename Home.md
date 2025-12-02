@@ -1,4 +1,6 @@
-# Brianna41 Portfolio
+![al
+![FOLM - Made with PosterMyWall (2) (1)](https://github.com/user-attachments/assets/e3ba5ef4-8160-46c0-b5e6-261758e67fbd)
+t](url)# Brianna41 Portfolio
 
 ## About Me
 I am a versatile graphic designer and creative professional passionate about turning ideas into visually engaging designs. My work spans posters, flyers, logos, brochures, illustrations, and multimedia projects. Each design is crafted to communicate ideas effectively and inspire action.
