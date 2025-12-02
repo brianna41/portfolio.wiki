@@ -1,7 +1,7 @@
-# Brianna41
+# Brianna41 Portfolio
 
 ## About Me
-I am a versatile graphic designer and creative professional passionate about turning ideas into visually engaging designs. My work spans posters, flyers, logos, brochures, illustrations, and multimedia projects.
+I am a versatile graphic designer and creative professional passionate about turning ideas into visually engaging designs. My work spans posters, flyers, logos, brochures, illustrations, and multimedia projects. Each design is crafted to communicate ideas effectively and inspire action.
 
 ---
 
@@ -35,6 +35,24 @@ Elegant and personalized invitations that reflect the style and theme of your sp
 </details>
 
 <details>
+<summary>Brochures</summary>
+
+Informative and visually appealing brochures that communicate your message effectively while reflecting your brand identity.
+
+![Brochure Example](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/brochure1.jpg)
+
+</details>
+
+<details>
+<summary>Company Profiles</summary>
+
+Professional layouts highlighting your company’s vision, services, and achievements.
+
+![Company Profile](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/company1.jpg)
+
+</details>
+
+<details>
 <summary>Logos & Branding</summary>
 
 Unique logos and visual identities that leave a lasting impression.
@@ -43,14 +61,62 @@ Unique logos and visual identities that leave a lasting impression.
 
 </details>
 
+<details>
+<summary>Project Management Visuals</summary>
+
+Creative and organized graphics for presentations, timelines, and reports.
+
+![Project Management](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/project1.jpg)
+
+</details>
+
+<details>
+<summary>Illustrations & Digital Artwork</summary>
+
+Custom illustrations and digital artwork bringing ideas to life with creativity and detail.
+
+![Illustration Example](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/illustration1.jpg)
+
+</details>
+
+<details>
+<summary>Voiceovers & Multimedia Design</summary>
+
+Professional voiceovers and multimedia projects enhancing videos and presentations.
+
+![Multimedia Example](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/multimedia1.jpg)
+
+</details>
+
+<details>
+<summary>Letterheads & Stationery</summary>
+
+Custom-designed letterheads and stationery reflecting professionalism and brand identity.
+
+![Letterhead Example](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/letterhead1.jpg)
+
+</details>
+
 ---
 
 ## Projects
 - **Business Flyer Project** – ![Image](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/flyer2.jpg)  
 - **Church Poster Project** – ![Image](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/poster2.jpg)  
+- **Wedding Invitation Project** – ![Image](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/wedding2.jpg)  
+- **Logo & Branding Project** – ![Image](https://user-images.githubusercontent.com/YOUR_IMAGE_URL/logo2.jpg)  
+*(Add more projects as needed)*
 
 ---
 
 ## Contact
 - Email: [brixelxpress@gmail.com](mailto:brixelxpress@gmail.com)  
 - GitHub: [https://github.com/brianna41](https://github.com/brianna41)
+
+---
+
+<hr>
+
+<footer style="text-align:center; padding:10px; color:#4B0082;">
+&copy; 2025 Brianna41 – All Rights Reserved<br>
+Creative designs for businesses, events, and brands.
+</footer>
